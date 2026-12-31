@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nerd Launcher</string>
+    <string name="dream_name">Protector Nerd</string>
+    <string name="power_service_name">Energía Nerd</string>
+    <string name="power_service_desc">Permite suspender el TV Box o abrir el menú de apagado desde Nerd Launcher.</string>
+
+    <!-- Header -->
+    <string name="header_inputs">ENTRADAS</string>
+    <string name="header_processes">PROCESOS</string>
+    <string name="header_settings">AJUSTES</string>
+    <string name="header_power">APAGAR</string>
+    <string name="net_offline">SIN RED</string>
+    <string name="net_ethernet">ETHERNET</string>
+    <string name="net_wifi">WI-FI</string>
+    <string name="net_online">EN LÍNEA</string>
+
+    <!-- Stats & Readouts -->
+    <string name="stat_selected">SELECCIÓN</string>
+    <string name="stat_last">ÚLTIMO USO</string>
+    <string name="stat_opened">ABIERTO</string>
+    <string name="stat_android">ANDROID</string>
+    <string name="stat_never">NUNCA</string>
+    <string name="stat_opened_fmt">%1$dx / 7D</string>
+    <string name="stat_move_arrows">FLECHAS MUEVEN</string>
+    <string name="stat_move_done">OK = LISTO</string>
+    <string name="stat_sideload_tag">[APK]</string>
+
+    <string name="week_day_fmt">SEM %1$02d · DÍA %2$03d</string>
+    <string name="dream_week_fmt">SEM %1$02d</string>
+    <string name="uptime_fmt">ACTIVO %1$s</string>
+    <string name="info_ram_label">RAM:</string>
+    <string name="info_ram_free_fmt">%1$d MB</string>
+    <string name="info_space_label">ESPACIO:</string>
+    <string name="info_space_free_fmt">%1$s</string>
+    <string name="info_ip_label">IP:</string>
+    <string name="info_apps_label">APPS:</string>
+    <string name="dream_prompt">&gt; PULSA CUALQUIER TECLA</string>
+
+    <!-- Relative time -->
+    <string name="ago_now">AHORA</string>
+    <string name="ago_min_fmt">HACE %1$dM</string>
+    <string name="ago_hour_fmt">HACE %1$dH</string>
+    <string name="ago_day_fmt">HACE %1$dD</string>
+
+    <!-- Empty state -->
+    <string name="empty_all_hidden">TODAS LAS APPS ESTÁN OCULTAS</string>
+    <string name="empty_no_apps">NO HAY APPS DISPONIBLES</string>
+    <string name="empty_show_apps">MOSTRAR APPS</string>
+
+    <!-- App context menu -->
+    <string name="menu_pin_dock">Fijar al dock</string>
+    <string name="menu_unpin_dock">Quitar del dock</string>
+    <string name="menu_move">Mover</string>
+    <string name="menu_customize">Nombre / Color</string>
+    <string name="menu_close_app">Cerrar app</string>
+    <string name="menu_force_stop">Forzar cierre</string>
+    <string name="menu_hide_app">Ocultar app</string>
+    <string name="menu_show_hidden">Mostrar apps</string>
+    <string name="menu_show_hidden_count">Mostrar apps (%1$d)</string>
+    <string name="menu_uninstall">Desinstalar</string>
+
+    <!-- Settings popup & dialog -->
+    <string name="menu_launcher_settings">Ajustes del launcher</string>
+    <string name="menu_system_settings">Ajustes de Android TV</string>
+    <string name="settings_title">AJUSTES DEL LAUNCHER</string>
+    <string name="settings_hint">&gt; OK / FLECHAS PARA CAMBIAR · SE APLICA AL INSTANTE</string>
+    <string name="setting_theme">TEMA</string>
+    <string name="setting_columns">COLUMNAS</string>
+    <string name="setting_sort">ORDEN DE APPS</string>
+    <string name="setting_sideloaded">APPS SIDELOADED (APK)</string>
+    <string name="setting_clock">FORMATO DE RELOJ</string>
+    <string name="setting_elements">MOSTRAR / OCULTAR ELEMENTOS</string>
+    <string name="setting_elements_count_fmt">%1$d / %2$d</string>
+    <string name="setting_dream_oled">PROTECTOR NEGRO OLED</string>
+    <string name="setting_dream_dim">PROTECTOR MODO TENUE</string>
+    <string name="setting_manage_hidden">APPS OCULTAS</string>
+
+    <!-- Show / Hide elements dialog -->
+    <string name="elements_title">MOSTRAR / OCULTAR ELEMENTOS</string>
+    <string name="elements_hint">&gt; OK / FLECHAS PARA CAMBIAR · AJUSTES SIEMPRE PERMANECE VISIBLE</string>
+    <string name="elements_show_all">MOSTRAR TODO</string>
+    <string name="btn_back">VOLVER</string>
+    <string name="elem_sec_header">CABECERA</string>
+    <string name="elem_sec_dashboard">PANEL PRINCIPAL</string>
+    <string name="elem_sec_info">BARRA DE SISTEMA</string>
+    <string name="elem_sec_extra">ESTÉTICA Y PROTECTOR</string>
+    <string name="elem_header_date">FECHA EN CABECERA</string>
+    <string name="elem_header_inputs">BOTÓN ENTRADAS HDMI</string>
+    <string name="elem_header_processes">BOTÓN PROCESOS</string>
+    <string name="elem_header_network">BOTÓN RED / WI-FI</string>
+    <string name="elem_header_wifi_pct">SEÑAL WI-FI (%)</string>
+    <string name="elem_header_power">BOTÓN APAGAR</string>
+    <string name="elem_badge">INSIGNIA TIEMPO ACTIVO</string>
+    <string name="elem_clock">RELOJ GRANDE</string>
+    <string name="elem_date_week">FECHA LARGA Y SEMANA</string>
+    <string name="elem_stats">TABLA DE ESTADÍSTICAS</string>
+    <string name="elem_info_bar">BARRA DE SISTEMA COMPLETA</string>
+    <string name="elem_info_ram">RAM LIBRE</string>
+    <string name="elem_info_space">ESPACIO LIBRE</string>
+    <string name="elem_info_ip">IP LOCAL (IPV4)</string>
+    <string name="elem_info_apps">CONTADOR DE APPS</string>
+    <string name="elem_dividers">LÍNEAS DIVISORAS</string>
+    <string name="elem_sideload_tag">ETIQUETA [APK] SIDELOAD</string>
+    <string name="elem_dream_info">RAM / ESPACIO EN PROTECTOR</string>
+    <string name="elem_dream_footer">PIE DEL PROTECTOR</string>
+    <string name="state_visible">VISIBLE</string>
+    <string name="state_hidden">OCULTO</string>
+
+    <string name="theme_nerd">NERD AMBER</string>
+    <string name="theme_oled">OLED PURO</string>
+    <string name="theme_matrix">MATRIX GREEN</string>
+    <string name="theme_gruvbox">GRUVBOX</string>
+    <string name="theme_catppuccin">CATPPUCCIN</string>
+
+    <string name="sort_manual">MANUAL</string>
+    <string name="sort_az">A - Z</string>
+    <string name="sort_most_used">MÁS USADAS (7D)</string>
+    <string name="sort_recent">RECIENTES</string>
+
+    <string name="clock_system">SISTEMA</string>
+    <string name="clock_24h">24 HORAS</string>
+    <string name="clock_12h">12 HORAS</string>
+
+    <string name="state_on">ACTIVO</string>
+    <string name="state_off">OCULTO</string>
+
+    <!-- Customize app dialog -->
+    <string name="customize_title">PERSONALIZAR APP</string>
+    <string name="customize_name_label">NOMBRE VISIBLE (VACÍO = ORIGINAL)</string>
+    <string name="customize_color_label">COLOR DE ACENTO</string>
+    <string name="customize_auto_color">AUTO</string>
+    <string name="btn_save">GUARDAR</string>
+    <string name="btn_reset">RESTABLECER</string>
+    <string name="btn_close">CERRAR</string>
+
+    <!-- Hidden apps dialog -->
+    <string name="hidden_title">APPS OCULTAS</string>
+    <string name="hidden_empty">NO HAY APPS OCULTAS</string>
+    <string name="hidden_show_selected">MOSTRAR SELECCIONADAS</string>
+    <string name="hidden_show_count">MOSTRAR (%1$d)</string>
+    <string name="hidden_show_all">MOSTRAR TODAS</string>
+
+    <!-- Processes dialog -->
+    <string name="proc_title">PROCESOS</string>
+    <string name="proc_ram_free_prefix">RAM LIBRE:</string>
+    <string name="proc_purge_all">PURGAR SEGUNDO PLANO</string>
+    <string name="proc_hint">&gt; OK EN UNA APP = CERRAR 2DO PLANO · 2DO OK = FORZAR DETENCIÓN</string>
+    <string name="proc_empty">NO HAY APPS INSTALADAS</string>
+    <string name="proc_closed">CERRADA</string>
+    <string name="proc_ok_force">OK = FORZAR INFO</string>
+    <string name="proc_unused">SIN USO</string>
+    <string name="proc_closing_fmt">CERRANDO %1$s</string>
+    <string name="proc_closed_hint_fmt">&gt; CERRADA 2DO PLANO: %1$s · OK DE NUEVO = FORZAR</string>
+    <string name="proc_closed_freed_fmt">&gt; %1$s CERRADA · +%2$d MB LIBERADOS</string>
+    <string name="proc_purging_fmt">&gt; PURGANDO %1$d APPS EN SEGUNDO PLANO...</string>
+    <string name="proc_purged_freed_fmt">&gt; PURGADAS %1$d APPS · +%2$d MB LIBERADOS</string>
+    <string name="proc_purged_ok_fmt">&gt; PURGADAS %1$d APPS · MEMORIA OPTIMIZADA</string>
+    <string name="proc_feedback_purge_ok">PURGA OK</string>
+
+    <!-- Power menu -->
+    <string name="power_title">ENERGÍA</string>
+    <string name="power_sleep">Suspender</string>
+    <string name="power_dialog">Apagar / Reiniciar</string>
+    <string name="power_enable_hint">ACTIVA \"ENERGÍA NERD\" EN ACCESIBILIDAD</string>
+    <string name="power_open_accessibility">Abrir Accesibilidad</string>
+</resources>

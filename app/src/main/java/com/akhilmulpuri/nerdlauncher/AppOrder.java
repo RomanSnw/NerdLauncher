@@ -1,18 +1,16 @@
 package com.akhilmulpuri.nerdlauncher;
 
-import android.animation.ObjectAnimator;
-import android.animation.ValueAnimator;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.net.Uri;
-import android.view.View;
 
-import java.util.Arrays;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.function.Function;
 
 /** User's app order (A-Z until they move something), plus the hold-menu helpers. */
@@ -27,16 +25,21 @@ final class AppOrder {
     <T> void apply(List<T> apps, Function<T, String> pkg) {
         String s = prefs.getString("list", "");
         if (s.isEmpty()) return;
-        List<String> saved = Arrays.asList(s.split(","));
+        String[] parts = s.split(",");
+        Map<String, Integer> pos = new HashMap<>(parts.length * 2);
+        for (int i = 0; i < parts.length; i++) pos.put(parts[i], i);
         apps.sort(Comparator.comparingInt(a -> {
-            int i = saved.indexOf(pkg.apply(a));
-            return i < 0 ? Integer.MAX_VALUE : i;
+            Integer i = pos.get(pkg.apply(a));
+            return i == null ? Integer.MAX_VALUE : i;
         }));
     }
 
     <T> void save(List<T> apps, Function<T, String> pkg) {
-        StringBuilder b = new StringBuilder();
-        for (T a : apps) b.append(b.length() == 0 ? "" : ",").append(pkg.apply(a));
+        StringBuilder b = new StringBuilder(apps.size() * 24);
+        for (int i = 0; i < apps.size(); i++) {
+            if (i > 0) b.append(',');
+            b.append(pkg.apply(apps.get(i)));
+        }
         prefs.edit().putString("list", b.toString()).apply();
     }
 
@@ -56,15 +59,5 @@ final class AppOrder {
                     .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (RuntimeException ignored) {
         }
-    }
-
-    /** Slow breathing on the item being moved. */
-    static ObjectAnimator pulse(View v) {
-        ObjectAnimator a = ObjectAnimator.ofFloat(v, "alpha", 1f, 0.35f);
-        a.setDuration(650);
-        a.setRepeatCount(ValueAnimator.INFINITE);
-        a.setRepeatMode(ValueAnimator.REVERSE);
-        a.start();
-        return a;
     }
 }

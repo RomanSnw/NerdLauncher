@@ -11,7 +11,7 @@
     android:clipChildren="false"
     android:clipToPadding="false">
 
-    <!-- Header: date left; inputs, network and settings right. -->
+    <!-- Header: date left; inputs, processes, network and settings right. -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="34dp"
@@ -37,6 +37,16 @@
             android:visibility="gone" />
 
         <TextView
+            android:id="@+id/btnProcesses"
+            style="@style/Nerd.Small"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:focusable="true" />
+
+        <TextView
             android:id="@+id/btnNet"
             style="@style/Nerd.Small"
             android:layout_width="wrap_content"
@@ -51,6 +61,16 @@
             style="@style/Nerd.Small"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/btnPower"
+            style="@style/Nerd.Small"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
             android:layout_marginEnd="-10dp"
             android:gravity="center"
             android:paddingStart="10dp"
@@ -58,7 +78,10 @@
             android:focusable="true" />
     </LinearLayout>
 
-    <View style="@style/Nerd.Line" android:layout_marginTop="8dp" />
+    <View
+        android:id="@+id/line1"
+        style="@style/Nerd.Line"
+        android:layout_marginTop="8dp" />
 
     <!-- Status badge. -->
     <TextView
@@ -68,16 +91,18 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="20dp"
         android:background="@color/yellow"
-        android:letterSpacing="0.1"
-        android:paddingStart="8dp"
+        android:letterSpacing="0.12"
+        android:paddingStart="9dp"
         android:paddingTop="5dp"
-        android:paddingEnd="8dp"
+        android:paddingEnd="9dp"
         android:paddingBottom="5dp"
         android:textColor="#FF141414"
-        android:textSize="14sp" />
+        android:textSize="13sp"
+        android:textStyle="bold" />
 
     <!-- Hero: big clock, its side notes, and the stats table. -->
     <LinearLayout
+        android:id="@+id/heroRow"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
@@ -91,13 +116,15 @@
             android:layout_marginStart="-4dp"
             android:format12Hour="h:mm"
             android:format24Hour="HH:mm"
+            android:letterSpacing="-0.03"
             android:textColor="@color/text"
-            android:textSize="118sp" />
+            android:textSize="116sp" />
 
         <LinearLayout
+            android:id="@+id/heroSide"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="12dp"
+            android:layout_marginStart="14dp"
             android:layout_marginTop="12dp"
             android:orientation="vertical">
 
@@ -108,9 +135,10 @@
                 android:layout_height="wrap_content"
                 android:format12Hour="a"
                 android:format24Hour=""
-                android:letterSpacing="0.1"
+                android:letterSpacing="0.08"
                 android:textColor="@color/text"
-                android:textSize="22sp" />
+                android:textSize="21sp"
+                android:textStyle="bold" />
 
             <TextView
                 android:id="@+id/dateLong"
@@ -130,19 +158,23 @@
         </LinearLayout>
 
         <View
+            android:id="@+id/heroSpacer"
             android:layout_width="0dp"
             android:layout_height="1dp"
             android:layout_weight="1" />
 
         <TableLayout
             android:id="@+id/stats"
-            android:layout_width="250dp"
+            android:layout_width="280dp"
             android:layout_height="wrap_content"
             android:layout_marginTop="16dp"
             android:stretchColumns="1" />
     </LinearLayout>
 
-    <View style="@style/Nerd.Line" android:layout_marginTop="10dp" />
+    <View
+        android:id="@+id/line2"
+        style="@style/Nerd.Line"
+        android:layout_marginTop="10dp" />
 
     <TextView
         android:id="@+id/info"
@@ -152,27 +184,15 @@
         android:paddingTop="13dp"
         android:paddingBottom="13dp" />
 
-    <View style="@style/Nerd.Line" />
+    <View
+        android:id="@+id/line3"
+        style="@style/Nerd.Line" />
 
-    <!-- Apps: dock row, then the rest. Built in code. -->
-    <ScrollView
-        android:id="@+id/scroll"
+    <!-- Apps: single Canvas-rendered grid (dock row + rest). -->
+    <com.akhilmulpuri.nerdlauncher.AppsGridView
+        android:id="@+id/appsGrid"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:clipChildren="false"
-        android:clipToPadding="false"
-        android:fillViewport="true"
-        android:overScrollMode="never"
-        android:paddingTop="18dp"
-        android:paddingBottom="18dp"
-        android:scrollbars="none">
-
-        <LinearLayout
-            android:id="@+id/apps"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:clipChildren="false"
-            android:orientation="vertical" />
-    </ScrollView>
+        android:focusable="true" />
 </LinearLayout>

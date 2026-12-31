@@ -1,8 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Nerd Launcher</string>
-    <string name="dream_name">Nerd Screensaver</string>
-
     <!-- Palette, after the reference dashboard. -->
     <color name="bg">#FF14161B</color>
     <color name="line">#FF2A2E36</color>
@@ -19,28 +16,30 @@
         <item name="android:colorBackground">@color/bg</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowFullscreen">true</item>
-        <item name="android:fontFamily">@font/nerd_mono</item>
+        <item name="android:fontFamily">@font/jetbrains_mono_nerd</item>
     </style>
 
     <style name="Nerd" parent="">
-        <item name="android:fontFamily">@font/nerd_mono</item>
+        <item name="android:fontFamily">@font/jetbrains_mono_nerd</item>
+        <item name="android:fontFeatureSettings">zero, tnum</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:singleLine">true</item>
         <item name="android:textAllCaps">true</item>
     </style>
     <style name="Nerd.Small">
-        <item name="android:textSize">15sp</item>
-        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.08</item>
         <item name="android:textColor">@color/mid</item>
     </style>
     <style name="Nerd.Key">
-        <item name="android:textSize">14sp</item>
-        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:letterSpacing">0.09</item>
         <item name="android:textColor">@color/dim</item>
     </style>
     <style name="Nerd.Value">
-        <item name="android:textSize">14sp</item>
-        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:letterSpacing">0.06</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/text</item>
         <item name="android:gravity">end</item>
     </style>

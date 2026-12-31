@@ -9,7 +9,7 @@ def sp(d,xy,t,font,fill,track):
 def banner(W=640,H=360,s=3):
     W2,H2=W*s,H*s; im=Image.new('RGB',(W2,H2),BG); d=ImageDraw.Draw(im)
     m=int(44*s)
-    sp(d,(m,int(40*s)),'NERD_OS v0.1',ImageFont.truetype(F,int(20*s)),DIM,int(3*s))
+    sp(d,(m,int(40*s)),'NERD_OS v0.9',ImageFont.truetype(F,int(20*s)),DIM,int(3*s))
     d.line([(m,int(84*s)),(W2-m,int(84*s))],fill=LINE,width=2*s)
     f=ImageFont.truetype(F,int(118*s))
     x=sp(d,(m-int(6*s),int(118*s)),'>_',f,TXT,0)

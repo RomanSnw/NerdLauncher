@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nerd Launcher</string>
+    <string name="dream_name">Nerd Screensaver</string>
+    <string name="power_service_name">Nerd Power</string>
+    <string name="power_service_desc">Allows putting the TV box to sleep or opening the native power menu from Nerd Launcher.</string>
+
+    <!-- Header -->
+    <string name="header_inputs">INPUTS</string>
+    <string name="header_processes">PROCESSES</string>
+    <string name="header_settings">SETTINGS</string>
+    <string name="header_power">POWER</string>
+    <string name="net_offline">OFFLINE</string>
+    <string name="net_ethernet">ETHERNET</string>
+    <string name="net_wifi">WI-FI</string>
+    <string name="net_online">ONLINE</string>
+
+    <!-- Stats & Readouts -->
+    <string name="stat_selected">SELECTED</string>
+    <string name="stat_last">LAST OPEN</string>
+    <string name="stat_opened">OPENED</string>
+    <string name="stat_android">ANDROID</string>
+    <string name="stat_never">NEVER</string>
+    <string name="stat_opened_fmt">%1$dx / 7D</string>
+    <string name="stat_move_arrows">ARROWS MOVE</string>
+    <string name="stat_move_done">OK = DONE</string>
+    <string name="stat_sideload_tag">[APK]</string>
+
+    <string name="week_day_fmt">WK %1$02d · DAY %2$03d</string>
+    <string name="dream_week_fmt">WK %1$02d</string>
+    <string name="uptime_fmt">UP %1$s</string>
+    <string name="info_ram_label">RAM:</string>
+    <string name="info_ram_free_fmt">%1$d MB</string>
+    <string name="info_space_label">DISK:</string>
+    <string name="info_space_free_fmt">%1$s</string>
+    <string name="info_ip_label">IP:</string>
+    <string name="info_apps_label">APPS:</string>
+    <string name="dream_prompt">&gt; PRESS ANY KEY</string>
+
+    <!-- Relative time -->
+    <string name="ago_now">NOW</string>
+    <string name="ago_min_fmt">%1$dM AGO</string>
+    <string name="ago_hour_fmt">%1$dH AGO</string>
+    <string name="ago_day_fmt">%1$dD AGO</string>
+
+    <!-- Empty state -->
+    <string name="empty_all_hidden">ALL APPS ARE HIDDEN</string>
+    <string name="empty_no_apps">NO APPS AVAILABLE</string>
+    <string name="empty_show_apps">SHOW APPS</string>
+
+    <!-- App context menu -->
+    <string name="menu_pin_dock">Pin to dock</string>
+    <string name="menu_unpin_dock">Unpin from dock</string>
+    <string name="menu_move">Move</string>
+    <string name="menu_customize">Rename / Color</string>
+    <string name="menu_close_app">Close app</string>
+    <string name="menu_force_stop">Force stop</string>
+    <string name="menu_hide_app">Hide app</string>
+    <string name="menu_show_hidden">Show apps</string>
+    <string name="menu_show_hidden_count">Show apps (%1$d)</string>
+    <string name="menu_uninstall">Uninstall</string>
+
+    <!-- Settings popup & dialog -->
+    <string name="menu_launcher_settings">Launcher settings</string>
+    <string name="menu_system_settings">Android TV settings</string>
+    <string name="settings_title">LAUNCHER SETTINGS</string>
+    <string name="settings_hint">&gt; OK / ARROWS TO CHANGE · CHANGES APPLY LIVE</string>
+    <string name="setting_theme">THEME</string>
+    <string name="setting_columns">COLUMNS</string>
+    <string name="setting_sort">APP ORDER</string>
+    <string name="setting_sideloaded">SIDELOADED APPS</string>
+    <string name="setting_clock">CLOCK FORMAT</string>
+    <string name="setting_elements">SHOW / HIDE ELEMENTS</string>
+    <string name="setting_elements_count_fmt">%1$d / %2$d</string>
+    <string name="setting_dream_oled">SCREENSAVER OLED BLACK</string>
+    <string name="setting_dream_dim">SCREENSAVER NIGHT DIM</string>
+    <string name="setting_manage_hidden">HIDDEN APPS</string>
+
+    <!-- Show / Hide elements dialog -->
+    <string name="elements_title">SHOW / HIDE ELEMENTS</string>
+    <string name="elements_hint">&gt; OK / ARROWS TO TOGGLE · SETTINGS BUTTON ALWAYS STAYS VISIBLE</string>
+    <string name="elements_show_all">SHOW ALL</string>
+    <string name="btn_back">BACK</string>
+    <string name="elem_sec_header">HEADER</string>
+    <string name="elem_sec_dashboard">DASHBOARD</string>
+    <string name="elem_sec_info">SYSTEM BAR</string>
+    <string name="elem_sec_extra">VISUALS &amp; SCREENSAVER</string>
+    <string name="elem_header_date">HEADER DATE</string>
+    <string name="elem_header_inputs">HDMI INPUTS BUTTON</string>
+    <string name="elem_header_processes">PROCESSES BUTTON</string>
+    <string name="elem_header_network">NETWORK / WI-FI BUTTON</string>
+    <string name="elem_header_wifi_pct">WI-FI SIGNAL (%)</string>
+    <string name="elem_header_power">POWER BUTTON</string>
+    <string name="elem_badge">UPTIME BADGE</string>
+    <string name="elem_clock">BIG CLOCK</string>
+    <string name="elem_date_week">LONG DATE &amp; WEEK</string>
+    <string name="elem_stats">APP STATS TABLE</string>
+    <string name="elem_info_bar">ENTIRE SYSTEM BAR</string>
+    <string name="elem_info_ram">FREE RAM</string>
+    <string name="elem_info_space">FREE STORAGE</string>
+    <string name="elem_info_ip">LOCAL IP (IPV4)</string>
+    <string name="elem_info_apps">APPS COUNTER</string>
+    <string name="elem_dividers">DIVIDER LINES</string>
+    <string name="elem_sideload_tag">[APK] SIDELOAD TAG</string>
+    <string name="elem_dream_info">SCREENSAVER RAM / DISK</string>
+    <string name="elem_dream_footer">SCREENSAVER FOOTER</string>
+    <string name="state_visible">VISIBLE</string>
+    <string name="state_hidden">HIDDEN</string>
+
+    <string name="theme_nerd">NERD AMBER</string>
+    <string name="theme_oled">OLED PURE</string>
+    <string name="theme_matrix">MATRIX GREEN</string>
+    <string name="theme_gruvbox">GRUVBOX</string>
+    <string name="theme_catppuccin">CATPPUCCIN</string>
+
+    <string name="sort_manual">MANUAL</string>
+    <string name="sort_az">A - Z</string>
+    <string name="sort_most_used">MOST USED (7D)</string>
+    <string name="sort_recent">RECENT</string>
+
+    <string name="clock_system">SYSTEM</string>
+    <string name="clock_24h">24 HOURS</string>
+    <string name="clock_12h">12 HOURS</string>
+
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+
+    <!-- Customize app dialog -->
+    <string name="customize_title">CUSTOMIZE APP</string>
+    <string name="customize_name_label">DISPLAY NAME (BLANK = DEFAULT)</string>
+    <string name="customize_color_label">ACCENT COLOR</string>
+    <string name="customize_auto_color">AUTO</string>
+    <string name="btn_save">SAVE</string>
+    <string name="btn_reset">RESET</string>
+    <string name="btn_close">CLOSE</string>
+
+    <!-- Hidden apps dialog -->
+    <string name="hidden_title">HIDDEN APPS</string>
+    <string name="hidden_empty">NO HIDDEN APPS</string>
+    <string name="hidden_show_selected">SHOW SELECTED</string>
+    <string name="hidden_show_count">SHOW (%1$d)</string>
+    <string name="hidden_show_all">SHOW ALL</string>
+
+    <!-- Processes dialog -->
+    <string name="proc_title">PROCESSES</string>
+    <string name="proc_ram_free_prefix">FREE RAM:</string>
+    <string name="proc_purge_all">PURGE BACKGROUND</string>
+    <string name="proc_hint">&gt; OK = CLOSE BACKGROUND · 2ND OK = FORCE STOP</string>
+    <string name="proc_empty">NO INSTALLED APPS</string>
+    <string name="proc_closed">CLOSED</string>
+    <string name="proc_ok_force">OK = FORCE INFO</string>
+    <string name="proc_unused">UNUSED</string>
+    <string name="proc_closing_fmt">CLOSING %1$s</string>
+    <string name="proc_closed_hint_fmt">&gt; CLOSED BG: %1$s · OK AGAIN = FORCE</string>
+    <string name="proc_closed_freed_fmt">&gt; %1$s CLOSED · +%2$d MB FREED</string>
+    <string name="proc_purging_fmt">&gt; PURGING %1$d BACKGROUND APPS...</string>
+    <string name="proc_purged_freed_fmt">&gt; PURGED %1$d APPS · +%2$d MB FREED</string>
+    <string name="proc_purged_ok_fmt">&gt; PURGED %1$d APPS · MEMORY OPTIMIZED</string>
+    <string name="proc_feedback_purge_ok">PURGE OK</string>
+
+    <!-- Power menu -->
+    <string name="power_title">POWER</string>
+    <string name="power_sleep">Sleep</string>
+    <string name="power_dialog">Power off / Restart</string>
+    <string name="power_enable_hint">ENABLE "NERD POWER" IN ACCESSIBILITY</string>
+    <string name="power_open_accessibility">Open Accessibility</string>
+</resources>

@@ -7,11 +7,11 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId 'com.akhilmulpuri.nerdlauncher'
+        applicationId 'com.akhilmulpuri.nerdlauncher.custom'
         minSdk 26
         targetSdk 34
-        versionCode 1
-        versionName '0.1'
+        versionCode 9
+        versionName '0.9'
     }
 
     // Dev key (signing/nerd.jks, git-ignored) so debug builds install over each other.
